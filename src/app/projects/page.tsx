@@ -23,7 +23,7 @@ export default function Projects() {
               href="/submit"
               className="font-medium text-blue-700 underline hover:text-blue-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
             >
-              Submit a project
+              View project
             </Link>
           </p>
         </div>
