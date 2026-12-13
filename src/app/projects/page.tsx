@@ -16,11 +16,11 @@ export default function Projects() {
       <p>Browse and discover open source projects that match your interests and skills.</p>
       {projects.length === 0 ? (
         <div className="mt-8 rounded-lg border border-black/10 p-6">
-          <p className="text-base font-medium">No projects yet</p>
+          <p className="text-base font-medium">No projects yet.</p>
           <p className="mt-2 text-sm text-black/75">
             Be the first to share an open source repository.{" "}
             <Link
-              href="/submit"
+              href="/submit-project"
               className="font-medium text-blue-700 underline hover:text-blue-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
             >
               View project
